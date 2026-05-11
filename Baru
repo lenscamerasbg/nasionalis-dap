@@ -1,0 +1,7 @@
+echo "# nasionalis-dap" >> README.md
+git init
+git tambahkan README.md
+git commit -m "komit pertama"
+cabang git -M utama
+git remote tambahkan asal https://github.com/lenscamerasbg/nasionalis-dap.git
+git push -u asal utama
